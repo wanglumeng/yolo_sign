@@ -1,0 +1,44 @@
+project:
+  name: yolo_sign_smoke
+  output_root: runs
+
+dataset:
+  root: data
+  train_images: data/images/train
+  val_images: data/images/val
+  test_images: data/images/test
+  train_labels: data/labels/train
+  val_labels: data/labels/val
+  test_labels: data/labels/test
+  classes_file: data/classes.yaml
+  cache_file: configs/archive/dataset_generated_smoke.yaml
+
+model:
+  pretrained: yolo11n.yaml
+  imgsz: 320
+  batch: 2
+  epochs: 1
+  optimizer: SGD
+  lr0: 0.01
+  weight_decay: 0.0005
+  patience: 5
+  workers: 0
+  seed: 42
+  device: cpu
+  amp: false
+
+augmentation:
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  degrees: 0.0
+  translate: 0.1
+  scale: 0.5
+  fliplr: 0.5
+  mosaic: 0.0
+  mixup: 0.0
+  copy_paste: 0.0
+
+artifacts:
+  weights_dir: models/weights
+  metrics_dir: reports/metrics

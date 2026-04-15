@@ -1,0 +1,13 @@
+names:
+  - speed_limit_30
+  - speed_limit_40
+  - speed_limit_60
+  - speed_limit_80
+  - stop
+  - yield
+  - no_entry
+  - no_left_turn
+  - go_straight
+  - keep_right
+  - school_zone
+  - construction

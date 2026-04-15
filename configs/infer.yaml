@@ -1,0 +1,13 @@
+inference:
+  weights: models/weights/best.pt
+  device: 0
+  imgsz: 640
+  conf: 0.25
+  iou: 0.6
+  max_det: 300
+  classes_file: data/classes.yaml
+
+output:
+  save_visualization: true
+  save_json: true
+  save_dir: reports/infer

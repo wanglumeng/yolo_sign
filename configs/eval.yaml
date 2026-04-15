@@ -1,0 +1,16 @@
+evaluation:
+  weights: models/weights/best.pt
+  data_yaml: configs/archive/dataset_generated.yaml
+  split: test
+  imgsz: 640
+  batch: 32
+  device: 0
+  conf: 0.25
+  iou: 0.6
+  max_det: 300
+  save_json: true
+
+outputs:
+  metrics_dir: reports/metrics
+  error_cases_dir: reports/error_cases
+  summary_name: eval_summary.json
